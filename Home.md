@@ -1,7 +1,7 @@
 Welcome to the Machine-Learning wiki!
 
 ## Importing Libraries:
-Here we will import different libraries to use their built in function for different operations that we don't want to implement ourselves.
+First we will import different libraries to use their built in function for different operations that we don't want to implement ourselves. We can import required libraries anywhere but before using it.
 
 There are many libraries for machine learning in python like:
 [numpy](http://www.numpy.org/),
